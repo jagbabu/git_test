@@ -9,4 +9,7 @@ def root():
 @app.get("/health")
 def health():
     return {"status": "healthy"}
+<<<<<<< HEAD
 printf("hello")
+=======
+>>>>>>> 44b792d (print remove)
